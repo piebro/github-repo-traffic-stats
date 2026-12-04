@@ -611,3 +611,4 @@ date,ref_1,ref_1_count,ref_1_uniques,ref_2,ref_2_count,ref_2_uniques,ref_3,ref_3
 2026-12-01,Google,46,29,delaybahn.com,23,20,piebro.github.io,21,11,huggingface.co,15,14,github.com,12,9,teams.public.onecdn.static.microsoft,3,3,zugmonitor.de,3,2,com.reddit.frontpage,2,2,search.brave.com,2,2,DuckDuckGo,1,1
 2026-12-02,Google,45,30,delaybahn.com,27,24,piebro.github.io,23,12,github.com,18,14,huggingface.co,17,16,zugmonitor.de,4,3,teams.public.onecdn.static.microsoft,3,3,com.reddit.frontpage,2,2,heise.de,2,2,search.brave.com,2,2
 2026-12-03,Google,34,22,delaybahn.com,27,24,github.com,19,15,huggingface.co,18,17,piebro.github.io,17,10,heise.de,4,3,zugmonitor.de,4,3,teams.public.onecdn.static.microsoft,3,3,search.brave.com,2,2,DuckDuckGo,1,1
+2026-12-04,Google,34,19,delaybahn.com,24,21,github.com,19,15,piebro.github.io,18,11,huggingface.co,15,15,heise.de,4,3,zugmonitor.de,4,3,teams.public.onecdn.static.microsoft,3,3,search.brave.com,2,2,Bing,1,1
